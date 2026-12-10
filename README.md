@@ -1,23 +1,19 @@
 # Othman Tmoulik - Official Hub
 
-From eviction to $10M+ in sales. Teaching Muslims to build wealth without losing their souls.
+From eviction to $10M+ in sales.
 
 ## 🚀 Main Platforms
-- 🌐 [Official Website](https://othmantmoulik.com/)
-- 🎓 [AlMasterclass](https://www.almasterclass.org/)
+- 🌐 [Official Website](https://link.freedbyai.com/website)
+- 🤖 [Freed by AI](https://link.freedbyai.com/freedbyai)
 
 ## 📱 Connect With Me
-- [LinkedIn](https://www.linkedin.com/in/othmantmoulik)
-- [X/Twitter](https://x.com/OthmanTmoulik)
-- [YouTube](https://www.youtube.com/@OthmanTmoulik)
-- [TikTok](https://www.tiktok.com/@othmantmoulik)
-- [Instagram](https://www.instagram.com/othmantmoulik)
-- [Facebook](https://www.facebook.com/othmantmoulik/)
-- [Bluesky](https://bsky.app/profile/othmantmoulik.bsky.social)
+- [LinkedIn](https://link.freedbyai.com/linkedin)
+- [X/Twitter](https://link.freedbyai.com/x)
+- [YouTube](https://link.freedbyai.com/youtube)
+- [TikTok](https://link.freedbyai.com/tiktok)
+- [Instagram](https://link.freedbyai.com/instagram)
+- [Facebook](https://link.freedbyai.com/facebook)
+- [Bluesky](https://link.freedbyai.com/bluesky)
 
 ## 💡 About
-Working closely with Russell Brunson on a revolutionary project for the Muslim community.
-
 Generated over $10M in sales | Built 30+ water wells | 2,000+ students transformed
-
-**Your poverty doesn't help Palestine. Your success might.**
